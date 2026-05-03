@@ -1,0 +1,125 @@
+@import url('https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;0,700;1,300;1,400&family=DM+Sans:ital,opsz,wght@0,9..40,300;0,9..40,400;0,9..40,500;0,9..40,600;0,9..40,700;1,9..40,300;1,9..40,400&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    --background: 30 25% 97%;
+    --foreground: 0 0% 12%;
+
+    --card: 30 20% 95%;
+    --card-foreground: 0 0% 12%;
+
+    --popover: 30 25% 97%;
+    --popover-foreground: 0 0% 12%;
+
+    --primary: 345 45% 25%;
+    --primary-foreground: 30 25% 97%;
+
+    --secondary: 32 30% 90%;
+    --secondary-foreground: 345 45% 25%;
+
+    --muted: 30 15% 92%;
+    --muted-foreground: 0 0% 35%;
+
+    --accent: 38 60% 55%;
+    --accent-foreground: 0 0% 12%;
+
+    --destructive: 0 84.2% 60.2%;
+    --destructive-foreground: 210 40% 98%;
+
+    --border: 30 15% 85%;
+    --input: 30 15% 85%;
+    --ring: 345 45% 25%;
+
+    --radius: 0.5rem;
+
+    /* Custom tokens */
+    --wine: 345 45% 25%;
+    --wine-light: 345 35% 35%;
+    --sand: 32 30% 90%;
+    --sand-light: 30 25% 95%;
+    --gold: 38 60% 55%;
+    --gold-light: 38 50% 70%;
+    --charcoal: 0 0% 15%;
+    --cream: 30 25% 97%;
+
+    --font-display: 'Cormorant Garamond', serif;
+    --font-body: 'DM Sans', sans-serif;
+
+    --sidebar-background: 0 0% 98%;
+    --sidebar-foreground: 240 5.3% 26.1%;
+    --sidebar-primary: 240 5.9% 10%;
+    --sidebar-primary-foreground: 0 0% 98%;
+    --sidebar-accent: 240 4.8% 95.9%;
+    --sidebar-accent-foreground: 240 5.9% 10%;
+    --sidebar-border: 220 13% 91%;
+    --sidebar-ring: 217.2 91.2% 59.8%;
+  }
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+
+  html {
+    scroll-behavior: smooth;
+  }
+
+  body {
+    @apply bg-background text-foreground font-body antialiased;
+  }
+
+  h1, h2, h3, h4, h5, h6 {
+    font-family: var(--font-display);
+    letter-spacing: 0.01em;
+  }
+}
+
+@layer utilities {
+  .font-display {
+    font-family: var(--font-display);
+  }
+  .font-body {
+    font-family: var(--font-body);
+  }
+  .text-gradient-gold {
+    background: linear-gradient(135deg, hsl(var(--gold)) 0%, hsl(var(--gold-light)) 100%);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+  }
+  .bg-wine {
+    background-color: hsl(var(--wine));
+  }
+  .bg-sand {
+    background-color: hsl(var(--sand));
+  }
+  .bg-cream {
+    background-color: hsl(var(--cream));
+  }
+  .bg-charcoal {
+    background-color: hsl(var(--charcoal));
+  }
+  .text-wine {
+    color: hsl(var(--wine));
+  }
+  .text-gold {
+    color: hsl(var(--gold));
+  }
+  .text-sand {
+    color: hsl(var(--sand));
+  }
+  .text-charcoal {
+    color: hsl(var(--charcoal));
+  }
+  .border-gold {
+    border-color: hsl(var(--gold));
+  }
+  .border-wine {
+    border-color: hsl(var(--wine));
+  }
+}
